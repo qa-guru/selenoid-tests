@@ -1,1 +1,1 @@
-{"id":"c79cb5bbd6bbd79ccfa756fba4945555","fullName":"tests.api.CmHubStatusApiTests.GET /status on CM hub port returns statistics JSON","name":"GET /status on CM hub port returns statistics JSON","status":"passed","testResultsByEnv":{"default":"b079e562b45654ec4ece436d5ceff523"}}
+{"id":"c79cb5bbd6bbd79ccfa756fba4945555","fullName":"tests.api.CmHubStatusApiTests.GET /status on CM hub port returns statistics JSON","name":"GET /status on CM hub port returns statistics JSON","status":"passed","testResultsByEnv":{"default":"0f67c4e06e8500d9a40e8360722e10ef"}}
