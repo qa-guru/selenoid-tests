@@ -1,1 +1,1 @@
-{"id":"040374477327c3c3669dfb3692a3e73b","fullName":"config.ConfigReaderCmTest.resolveCmUiUrl uses cmUiPort with trailing slash","name":"resolveCmUiUrl uses cmUiPort with trailing slash","status":"passed","testResultsByEnv":{"default":"7be8c3527105981ce025b37e7311672e"}}
+{"id":"040374477327c3c3669dfb3692a3e73b","fullName":"config.ConfigReaderCmTest.resolveCmUiUrl uses cmUiPort with trailing slash","name":"resolveCmUiUrl uses cmUiPort with trailing slash","status":"passed","testResultsByEnv":{"default":"96fe7a670835e5013f0e272ed6a947b9"}}
