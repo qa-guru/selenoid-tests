@@ -1,0 +1,1 @@
+{"id":"bf0ad518ea4949cd18428449d1b6cdec","fullName":"peer /css/* (no react-ui styles.css barrel) > Session page CSS has no :root and replaces style.css.ts","name":"Session page CSS has no :root and replaces style.css.ts","status":"passed","testResultsByEnv":{"default":"38c90f844c94040423c0080c6c198cda"}}
