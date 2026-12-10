@@ -1,0 +1,1 @@
+{"id":"d9062d93bd8b51d376fdef14d271afc3","fullName":"capabilitiesLogic > pickDefaultWebdriverBrowser falls back to -min when no full chrome exists","name":"pickDefaultWebdriverBrowser falls back to -min when no full chrome exists","status":"passed","testResultsByEnv":{"default":"eef020bec83f0786256f5e53acf59bdf"}}
