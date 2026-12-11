@@ -1,1 +1,1 @@
-{"id":"9748bec710b2856d6b3c54720ed8ecc1","fullName":"tests.integration.CmInstallerLifecycleTests.configure writes browsers.json from dev catalog","name":"configure writes browsers.json from dev catalog","status":"passed","testResultsByEnv":{"default":"bf74f9cb8604afe2d72d37408c035e56"}}
+{"id":"9748bec710b2856d6b3c54720ed8ecc1","fullName":"tests.integration.CmInstallerLifecycleTests.configure writes browsers.json from dev catalog","name":"configure writes browsers.json from dev catalog","status":"passed","testResultsByEnv":{"default":"d7623f8d82a1f2a958c198f17c03f933"}}
