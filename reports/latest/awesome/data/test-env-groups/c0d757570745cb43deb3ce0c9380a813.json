@@ -1,0 +1,1 @@
+{"id":"c0d757570745cb43deb3ce0c9380a813","fullName":"waitForLiveSession > resolves true when the session is already in the initial snapshot","name":"resolves true when the session is already in the initial snapshot","status":"passed","testResultsByEnv":{"default":"22fb7ee1bc6b2c5dc56119e96b82921d"}}
