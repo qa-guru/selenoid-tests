@@ -1,0 +1,1 @@
+{"id":"ced4ad7ffe94bcb64185d47cf6377f16","fullName":"tests.api.HubSessionDeleteSlaTests.DELETE /wd/hub/session/{id} returns within 5s","name":"DELETE /wd/hub/session/{id} returns within 5s","status":"passed","testResultsByEnv":{"default":"93ab6df4ed4e3da253ac8df9aa49b1c9"}}
