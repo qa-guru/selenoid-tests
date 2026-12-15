@@ -1,1 +1,1 @@
-{"id":"2a9992b8180a24cabd0f5274f038cbf1","fullName":"tests.api.HubWelcomeApiTests.GET / returns Selenoid welcome text","name":"GET / returns Selenoid welcome text","status":"passed","testResultsByEnv":{"default":"6d62f66e71069e78593da8f6985cdcb2"}}
+{"id":"2a9992b8180a24cabd0f5274f038cbf1","fullName":"tests.api.HubWelcomeApiTests.GET / returns Selenoid welcome text","name":"GET / returns Selenoid welcome text","status":"passed","testResultsByEnv":{"default":"c28026c67dc2479f2588f347f4fcd416"}}

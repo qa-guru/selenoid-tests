@@ -1,1 +1,1 @@
-{"id":"33dab2a20de050c827090bb01f2ae85c","fullName":"tests.api.UiStatusTests.GET UI /status returns proxied hub statistics JSON","name":"GET UI /status returns proxied hub statistics JSON","status":"passed","testResultsByEnv":{"default":"6c176e8f210b391bd2ddfce3ac4fc51a"}}
+{"id":"33dab2a20de050c827090bb01f2ae85c","fullName":"tests.api.UiStatusTests.GET UI /status returns proxied hub statistics JSON","name":"GET UI /status returns proxied hub statistics JSON","status":"passed","testResultsByEnv":{"default":"0198e0ec414dcd8634fb0a047c41abc8"}}
