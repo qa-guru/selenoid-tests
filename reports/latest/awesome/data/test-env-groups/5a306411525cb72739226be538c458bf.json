@@ -1,0 +1,1 @@
+{"id":"5a306411525cb72739226be538c458bf","fullName":"tests.api.UiPingVersionTests.GET /ping version contains git revision marker","name":"GET /ping version contains git revision marker","status":"passed","testResultsByEnv":{"default":"f8784c79e7df3837b7fd9ddd65475ce6"}}
