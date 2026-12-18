@@ -1,1 +1,1 @@
-{"id":"6d48fa5171befb4482d26ff5fa7d3c77","fullName":"config.ConfigReaderCmTest.resolveCmHubUrl uses cmHubPort with trailing slash","name":"resolveCmHubUrl uses cmHubPort with trailing slash","status":"passed","testResultsByEnv":{"default":"e191247fd7b8d3744c5d5dd1f33a34d9"}}
+{"id":"6d48fa5171befb4482d26ff5fa7d3c77","fullName":"config.ConfigReaderCmTest.resolveCmHubUrl uses cmHubPort with trailing slash","name":"resolveCmHubUrl uses cmHubPort with trailing slash","status":"passed","testResultsByEnv":{"default":"d340ba1e75cfa75743aea3c0ff647c2e"}}
